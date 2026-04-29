@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Love ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="hearts-container"></div>
+
+<button onclick="startMusic()">Play Music 🎵</button>
+
+<audio id="music" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- PAGE 1 -->
+<div id="page1" class="page active">
+  <img src="cat.gif.jpg" class="cute">
+  <h2>HEY… YOU CAN'T SAY NO TO ME TODAY 😏</h2>
+
+  <div class="buttons">
+    <button onclick="yesClick()">YES 💖</button>
+    <button id="noBtn">NO 😭</button>
+  </div>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="page">
+  <h1>hehe I knew it 😌❤️</h1>
+  <button onclick="nextPage()">Continue 💌</button>
+</div>
+
+<!-- PAGE 3 -->
+<div id="page3" class="page">
+  <div class="letter">
+    <h2>LOVE YOU BABY💕</h2>
+    <p id="text"></p>
+  </div>
+</div>
+
+<!-- PAGE 4 -->
+<div id="page4" class="page">
+  <h2>Our Memories 💖</h2>
+
+  <div class="gallery">
+    <img src="pic1.jpg.jpg">
+    <img src="pic2.jpg.jpg">
+    <img src="pic3.jpg.jpg">
+  </div>
+</div>
+
+<div class="quote">
+  <p>
+    "No matter where life takes us,  
+    I will always choose you. 💕"
+  </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

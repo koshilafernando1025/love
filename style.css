@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive;
+  background: linear-gradient(135deg, #ffe6f0, #fff5f8);
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* PAGE SYSTEM */
+.page {
+  position: absolute;
+  width: 100%;
+  min-height: 100vh;
+  top: 0;
+  left: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  opacity: 0;
+  transform: translateY(30px);
+  pointer-events: none;
+  transition: all 1s ease;
+}
+
+.page.active {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* TEXT */
+h1, h2 {
+  color: #ff4d88;
+}
+
+/* BUTTONS */
+button {
+  padding: 12px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 20px;
+  background: #ff80aa;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff4d88;
+}
+
+/* NO BUTTON */
+.buttons {
+  position: relative;
+  height: 120px;
+}
+
+#noBtn {
+  position: absolute;
+}
+
+/* IMAGES */
+.cute {
+  width: 180px;
+}
+
+/* 💖 FIXED GALLERY */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;   /* 🔥 prevents distortion */
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.08);
+}
+
+/* LETTER */
+.letter {
+  background: #fff0f5;
+  padding: 20px;
+  border-radius: 15px;
+  width: 70%;
+}
+
+/* HEARTS */
+#hearts-container {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.heart {
+  position: absolute;
+  bottom: -20px;
+  font-size: 20px;
+  animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-100vh); opacity: 0; }
+}
